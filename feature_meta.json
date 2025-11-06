@@ -1,0 +1,113 @@
+{
+  "Gender": {
+    "type": "categorical",
+    "classes": [
+      "Female",
+      "Male"
+    ]
+  },
+  "Age": {
+    "type": "numeric",
+    "min": 14.0,
+    "max": 61.0,
+    "mean": 24.312599908574136
+  },
+  "Height": {
+    "type": "numeric",
+    "min": 1.45,
+    "max": 1.98,
+    "mean": 1.7016773533870204
+  },
+  "Weight": {
+    "type": "numeric",
+    "min": 39.0,
+    "max": 173.0,
+    "mean": 86.58605812648035
+  },
+  "family_history_with_overweight": {
+    "type": "categorical",
+    "classes": [
+      "no",
+      "yes"
+    ]
+  },
+  "FAVC": {
+    "type": "categorical",
+    "classes": [
+      "no",
+      "yes"
+    ]
+  },
+  "FCVC": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 3.0,
+    "mean": 2.4190430615821885
+  },
+  "NCP": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 4.0,
+    "mean": 2.6856280497394596
+  },
+  "CAEC": {
+    "type": "categorical",
+    "classes": [
+      "Always",
+      "Frequently",
+      "Sometimes",
+      "no"
+    ]
+  },
+  "SMOKE": {
+    "type": "categorical",
+    "classes": [
+      "no",
+      "yes"
+    ]
+  },
+  "CH2O": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 3.0,
+    "mean": 2.0080114040738986
+  },
+  "SCC": {
+    "type": "categorical",
+    "classes": [
+      "no",
+      "yes"
+    ]
+  },
+  "FAF": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 1.0102976958787304
+  },
+  "TUE": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 2.0,
+    "mean": 0.657865923732828
+  },
+  "CALC": {
+    "type": "categorical",
+    "classes": [
+      "Always",
+      "Frequently",
+      "Sometimes",
+      "no"
+    ]
+  },
+  "MTRANS": {
+    "type": "categorical",
+    "classes": [
+      "Automobile",
+      "Bike",
+      "Motorbike",
+      "Public_Transportation",
+      "Walking"
+    ]
+  }
+}
